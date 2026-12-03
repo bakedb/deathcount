@@ -3,6 +3,8 @@
 This Minecraft Paper plugin counts the amount of deaths that each player has, and announces it server-wide once they die again.
 ![img.png](img/img.png)
 
+Supports all versions 1.21.11+. The project can probably be compiled for earlier versions, so you can give it a try from the GitHub repository.
+
 ## Notes
 The death screen message will not be modified if the show death messages in chat gamerule is disabled.
 
