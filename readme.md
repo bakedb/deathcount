@@ -15,8 +15,7 @@ You can configure the following options in plugins/Deathcount/config.yml:
 - `show-total-deathcount`: Toggle "The total deathcount for all players is [all player's death count]." message.
 
 ## Spigot Support
-Note that there is a Spigot version available, but it is very bare-bones and only implements death counters and only modifies the death messages in chat.
-Please use the Paper version if you are able to.
+Note that there is a Spigot version available, but it does not include commands. The Paper version is reccomended.
 
 ## Commands
 `/deathcount:setdeathcount <deaths> <target>`
